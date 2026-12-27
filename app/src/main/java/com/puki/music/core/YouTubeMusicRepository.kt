@@ -39,7 +39,7 @@ object YouTubeMusicRepository {
 
         val req = Request.Builder()
             .url("$BASE_URL/$endpoint?prettyPrint=false")
-            .header("User-Agent", "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36")
+            .header("User-Agent", "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36")
             .header("Content-Type", "application/json")
             .header("Referer", "https://music.youtube.com/")
             .post(body)

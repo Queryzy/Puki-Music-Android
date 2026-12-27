@@ -3565,7 +3565,12 @@ fun SettingsTab(
                         .verticalScroll(rememberScrollState())
                 ) {
                     Text(
-                        text = "• v1.0.70: Lyric Stepper, Quick Play Album, Save as Playlist & Humanized UI:\n" +
+                        text = "• v1.0.71: Fix CDN YouTube & Engine Upgrade:\n" +
+                                "  - Fix Akses CDN YouTube Bermasalah: Upgrade mesin ekstraksi NewPipeExtractor v0.26.5 → v0.27.2 dengan workaround protokol SABR YouTube via player client visionOS, menembus blokir streaming URL & HTTP 403 googlevideo.\n" +
+                                "  - Update n-sig & Deobfuscation Throttling: Parsing parameter throttling n-sig terbaru agar URL CDN tidak kedaluwarsa di tengah pemutaran.\n" +
+                                "  - User-Agent Chrome 131: Selaraskan seluruh HTTP handshake (Stream, Playback, YTM InnerTube, Importer) dengan browser modern agar tidak dianggap bot oleh YouTube.\n" +
+                                "  - Fix Parsing Shorts View Count & Playlist Items: Perbaikan penghitungan views dan ekstraksi item playlist dari perubahan UI YouTube terbaru.\n\n" +
+                                "• v1.0.70: Lyric Stepper, Quick Play Album, Save as Playlist & Humanized UI:\n" +
                                 "  - Kalibrasi Waktu Lirik ([-0.5s ... +0.5s]): Stepper bar melayang di atas karaoke untuk menyamakan waktu lirik per lagu secara permanen.\n" +
                                 "  - Putar Cepat Album: Tombol Play instan di pojok thumbnail album pencarian untuk langsung mendengarkan album tanpa harus membuka dialog.\n" +
                                 "  - Jadikan Album Sebagai Playlist: Tombol Simpan Playlist di lembar album untuk mengonversi seluruh tracklist menjadi playlist pribadi dengan sinkronisasi E2EE otomatis.\n" +
